@@ -1,8 +1,8 @@
 import os
 
 # ========== BOT CONFIG ==========
-API_ID = int(os.getenv("API_ID", "22834593"))
-API_HASH = os.getenv("API_HASH", "f400bc1d1baeb9ae93014ce3ee5ea835")
+API_ID = int(os.getenv("API_ID", "22091901"))
+API_HASH = os.getenv("API_HASH", "54b0cd5fb47a40265b197f1a110b20b8")
 BOT_TOKEN = os.getenv("BOT_TOKEN", "8628889832:AAGl2wiVQiEwH1YMkFnc4R4Ys-sKUfHpK4k")
 STRING_SESSION = os.getenv("STRING_SESSION", "AQFRGH0AZDBKRNad532JmrKKWjJsunU2j-cUM-ONLPdkuuVcERRXJo_1u-ahULkPzPiMvSjOIgOGbVa1OnnCmjcs1n9BXIByomrVtYTW_KzlKvCdpzl8R5g5f6W4KKIugfeZLVEmpl9KfJTtO5tSGh_dv1-K70KaXIDFA5XsShbY02XtSf5KibzTqKae_wm9t5ypzfS38CcCPPnANmSRlvRse-PGtdMTUbDfKzwQzL9mgQW9ZEl_YlrOdtd2j_FWQb4zjOFagUJ0CgaQw_qtGIBRmUsTBC-8IWkcDwiv_VYlLOp6hLFWQso2sRI0AuNNRgfXylGd6rycTT2khdZeD_1cLnZmqwAAAAH58KNUAA")
 
